@@ -19,10 +19,12 @@ by day — building AI tools to automate that same work by night.
 ---
 
 ## Domain
-Construction Estimating    ████████████████████  Procore · HeavyBid · Bluebeam
-Project Controls           ████████████████░░░░  Primavera P6 · Power BI · RSMeans
-RAG / AI Pipelines         ████████████████░░░░  pgvector · Claude API · OpenAI
-Full-Stack Dev             ██████████████░░░░░░  Next.js · TypeScript · Supabase
+
+| | Skills |
+|---|---|
+| 🏗️ Construction | Procore · HeavyBid · Bluebeam · Primavera P6 · RSMeans · Power BI |
+| 🤖 AI & Automation | RAG Pipelines · pgvector · Claude API · OpenAI Embeddings |
+| 💻 Development | Next.js · TypeScript · Supabase · Vercel |
 
 ---
 
